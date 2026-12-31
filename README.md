@@ -1,6 +1,6 @@
 # Посмотри в окно
 
-[Репозиторий проекта](https://github.com/meeucg/posmotri-v-okno-ad) · [Макет в Figma](https://clck.ru/3MwW4u)
+[Репозиторий проекта](https://github.com/meeucg/posmotri-v-okno-ad) · [Макет в Figma](https://clck.ru/3MwW4u) · [Автотесты](https://github.com/meeucg/posmotri-v-okno-ad/actions)
 
 Сервис показывает короткие видео из разных городов. Введите название города или выберите время суток, нажмите «Найти» и откройте нужное видео в списке справа. Кнопка «Показать еще» загружает следующую подборку.
 
